@@ -1,0 +1,52 @@
+"""Game configuration and display constants."""
+
+import pygame
+
+# Logical game resolution (game runs at this size, scales to display)
+GAME_WIDTH, GAME_HEIGHT = 800, 600
+PADDLE_WIDTH, PADDLE_HEIGHT = 15, 100
+PADDLE_MARGIN = 30
+BALL_SIZE = 15
+PADDLE_SPEED = 8
+BALL_SPEED = 7
+FPS = 60
+
+# Center line
+CENTER_LINE_WIDTH = 4
+CENTER_LINE_DASH_LENGTH = 20
+CENTER_LINE_GAP = 15
+
+# Score display (5x7 bitmap font)
+SCORE_OFFSET = 50
+SCORE_Y = 40
+LOGICAL_SCORE_HEIGHT = 48
+
+# Prompt / controls text (5x7 bitmap font)
+LOGICAL_PROMPT_HEIGHT = 14
+BITMAP_FONT_CHAR_W = 5
+BITMAP_FONT_CHAR_H = 7
+BITMAP_FONT_SPACING = 1
+CONTROLS_Y = 8
+PROMPT_BOTTOM_OFFSET = 8
+PROMPT_RECT_PADDING_X = 16
+PROMPT_RECT_PADDING_Y = 8
+
+# Paddle angle when ball hits (affects deflection)
+PADDLE_ANGLE_FACTOR = 0.5
+
+# Window icon
+ICON_SIZE = 32
+ICON_PADDLE_WIDTH, ICON_PADDLE_HEIGHT = 3, 12
+ICON_MARGIN = 4
+ICON_DASH_WIDTH, ICON_DASH_HEIGHT = 2, 4
+ICON_DASH_Y_START, ICON_DASH_Y_STEP = 4, 8
+ICON_BALL_SIZE = 4
+
+# Colors
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+DARK_GRAY = (40, 40, 40)
+PROMPT_GRAY = (140, 140, 140)
+
+# Display
+DISPLAY_FLAGS = pygame.RESIZABLE | pygame.DOUBLEBUF
